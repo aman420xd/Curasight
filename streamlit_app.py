@@ -18,7 +18,6 @@ from sklearn.svm import SVC
 
 
 st.set_page_config(page_title="Breast Cancer Detection", layout="wide")
-st.set_option("deprecation.showPyplotGlobalUse", False)
 
 
 @st.cache_data(show_spinner=False)
@@ -186,4 +185,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
